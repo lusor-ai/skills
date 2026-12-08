@@ -32,8 +32,9 @@ Lusor grants credits only after maintainer review and merge. Opening a pull
 request earns nothing. In lusor-ai/lusor a pull request counts as merged when
 Lusor applies it, as that repository's `CONTRIBUTING.md` describes.
 
-Typo fixes, formatting-only edits, link fixes and skills for apps already in
-`skills/` do not qualify.
+Typo fixes, formatting-only edits, link fixes and duplicate new skill
+submissions for apps already in `skills/` do not qualify. Substantive updates
+and `references/*.md` files for existing skills qualify for the 500-credit tier.
 
 Every pull request follows these rules:
 
