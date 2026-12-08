@@ -28,9 +28,10 @@ bundle_id: com.ebay.iphone
 - An auction shows the current bid, the bid count and the time left instead of a fixed price.
 
 ## Do not buy unless explicitly asked
-- When the task asks you to buy or bid on an item, do it: tap Buy It Now, Add to cart, Place bid or Make offer and complete the payment confirmation.
-- Otherwise never tap those buttons, and never buy, bid or make an offer.
-- A purchase or bid prompt the task did not ask for stops the run, and you ask the person.
+- When the task explicitly asks you to buy an item, use Buy It Now or Add to cart and complete the checkout and payment confirmation.
+- When the task explicitly asks you to bid on an auction, use Place bid up to the stated limit only. Never tap Buy It Now or complete a purchase or payment on a bid-only request.
+- When the task explicitly asks you to make an offer, use Make offer for the stated amount only. Never complete an outright purchase or unrequested payment.
+- Otherwise never tap Buy It Now, Add to cart, Place bid or Make offer, and stop and ask the person if an unrequested purchase, bid, offer or payment prompt appears.
 - Leave protection plan add-ons unchecked unless the task asks for one.
 - Add to Watchlist saves the item to the person's account. Don't tap it unless the task asks.
 
