@@ -59,9 +59,7 @@ values with `type()` and NEVER ask the human to paste one (see the agent guideli
 system prompt (e.g. `instagram.username`, `instagram.password`). If no CREDENTIALS
 section exists, the session has no vault: do not attempt login; call `request_human()`.
 
-1. Launch the app: `open_app({ app: "com.instagram.android" })`. If the login
-   screen appears (username + password fields with a "Log in" button), proceed;
-   if you land on the Home feed you are already logged in.
+1. Launch the app: `open_app({ app: "com.instagram.android" })`. If the "Join Instagram" welcome screen appears, tap "I already have a profile" to open the login form (username/email/mobile number and password fields with a "Log in" button); if you land on the Home feed you are already logged in.
 2. Observe the screen: the login form fields carry `[N]` markers in the UI state.
 3. Type the username by id (taps + focuses the field, then types on-device):
    `type_secret({ secret_id: "instagram.username", index: <username-field-index>, clear: true })`
