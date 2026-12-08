@@ -19,7 +19,11 @@ When no one is signed in, DoorDash opens straight on a sign-in screen. It shows:
 - a "Search Nearby" button at the bottom. There is no button labeled "Browse as guest".
 
 ## Search Nearby gotcha
-"Search Nearby" is the only guest path, and it may not load. On Android it showed a blank white screen with a red loading spinner for about 20 seconds and no tabs, address bar or search box. Wait once for up to 20 seconds. If the home screen still has not loaded, stop and tell the person that DoorDash needs them to sign in. Don't tap Search Nearby again and again.
+"Search Nearby" is the only guest path, and it may not load.
+- On Android it showed a blank white screen with a red loading spinner for about 20 seconds and no tabs, address bar or search box. Wait once for up to 20 seconds.
+- On iPhone it opened a "Whoops" sheet: "The data couldn't be read because it isn't in the correct format." Tap OK.
+
+If the home screen has not loaded, stop and tell the person that DoorDash needs them to sign in. Don't tap Search Nearby again and again.
 
 Never type a phone number, email, code or password, and never pick a sign-in option yourself. If the task needs the person's account, stop and ask them to sign in.
 
@@ -37,6 +41,9 @@ Never type a phone number, email, code or password, and never pick a sign-in opt
 ## Interruptions
 - A location prompt: tap Don't allow unless the task needs the phone's location. If it does, ask the person first.
 - A notification prompt: tap Don't allow.
+
+## Reference guides
+- [references/sign-in-and-guest-gates.md](references/sign-in-and-guest-gates.md): the signed-out screen and how Search Nearby fails on each platform.
 
 ## Before reporting
 Report each value with the store it came from: rating, delivery time and fees as the screen shows them.

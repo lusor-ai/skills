@@ -23,6 +23,7 @@ bundle_id: com.walmart.electronics
 - Sorting is inside the Filters sheet, not a separate button. Sort by offers Best Match, Price: Low to High, Price: High to Low, Best Seller, Highly Rated and New Arrivals.
 - The Filters sheet also lists Brand, Customer Rating, Availability, Deals and sections that depend on the product type. Scroll the sheet to reach a section.
 - Apply with the results button at the bottom of the sheet. Read the results header and the selected pills back after applying.
+- On iPhone the search results stay in the accessibility tree behind the open Filters sheet. Match controls inside the sheet.
 
 ## Reading a product
 - A result card shows the title, price, rating with the review count, and delivery line. Results marked Sponsored come first. Skip them unless the task asks for the first result of any kind.
@@ -31,6 +32,8 @@ bundle_id: com.walmart.electronics
 
 ## iPhone gotcha
 On iPhone a tap on a result card may add the item to the cart instead of opening it. Check the cart count after each tap. If an item was added by mistake, open the cart and remove that item. Confirm the cart is back to its earlier state, since it may already hold the person's items.
+
+On the product page a sticky bar above the tab bar holds Buy now and Add to cart. It stays on screen while you scroll. Keep taps away from it unless the task asks you to buy.
 
 ## Do not buy unless explicitly asked
 - When the task asks you to buy an item, buy it: tap Add to cart or Buy now, continue to checkout and complete the payment confirmation with Place order.
@@ -42,6 +45,10 @@ On iPhone a tap on a result card may add the item to the cart instead of opening
 - A sign in prompt: close it unless the task needs the person's account. If it does, stop and ask the person.
 - A location or notification prompt: tap Don't allow unless the task needs it.
 - The header may show a shipping address. Don't report it.
+
+## Reference guides
+- [references/filters-and-sort.md](references/filters-and-sort.md): the fulfillment bar, filter pills and the two-column Filters sheet.
+- [references/product-page.md](references/product-page.md): a safe tap on a result card, the product page sections and the bottom bar.
 
 ## Before reporting
 Report the product title with its price, rating and review count as the screen shows them.
