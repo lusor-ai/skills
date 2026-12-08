@@ -33,8 +33,11 @@ bundle_id: com.bestbuy.buyapp
 - "More options from Best Buy" lists Open-Box prices. Keep them apart from the new price.
 - A sticky bar at the bottom always shows the price and Add to cart. Its tabs Top, Product details, Reviews and Questions jump down the page.
 
-## Do not buy
-Add to cart and checkout start a purchase. Tap them only when the task asks you to buy that item. If an item lands in the cart by mistake, open the cart, remove it and confirm the cart is empty again.
+## Do not buy unless explicitly asked
+- When the task asks you to buy an item, buy it: add it to the cart, check out and complete the payment confirmation.
+- Otherwise never tap Add to cart or checkout, and never add a membership or protection plan.
+- A purchase prompt the task did not ask for stops the run, and you ask the person.
+- If an item lands in the cart by mistake, open the cart and remove that item. Confirm the cart is back to its earlier state, since it may already hold the person's items.
 
 ## Interruptions
 - A sign-in prompt: close it unless the task needs the person's account. If it does, stop and ask the person.

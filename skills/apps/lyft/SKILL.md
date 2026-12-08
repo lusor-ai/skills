@@ -22,8 +22,11 @@ bundle_id: com.zimride.instant
 - Lyft asks for the destination and uses the phone's location for pickup. Check the pickup and destination shown match the task before reading any price or time.
 - Ride options list a price and a pickup or arrival time each. Report them with the option name, as the screen shows them.
 
-## Do not request a ride
-The request button books a ride and charges the person. Tap it only when the task asks you to request that ride. A ride the task did not ask for stops the run, and you ask the person. Don't change the saved payment method.
+## Do not request a ride unless explicitly asked
+- When the task asks you to request a ride, request it: tap the request button and complete any payment confirmation.
+- Otherwise never tap the request button. It books a ride and charges the person.
+- A ride prompt the task did not ask for stops the run, and you ask the person.
+- Don't change the saved payment method.
 
 ## Interruptions
 - A location prompt: Lyft needs it for pickup. Allow it only when the task needs a ride quote or a ride. Otherwise tap Don't allow.

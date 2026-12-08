@@ -33,8 +33,10 @@ bundle_id: com.booking.BookingApp
 - Promo cards (identity checks, credit cards) sit between properties. Skip them.
 - Tap a card to open the property: title, score, address, photos, Property highlights, check-in and check-out, and "See your options" for the rooms.
 
-## Do not book
-Select, Reserve and any payment button start a booking. Tap them only when the task asks you to book that room for those dates. An unrequested booking stops the run, and you ask the person.
+## Do not book unless explicitly asked
+- When the task asks you to book a room for given dates, book it: tap Select and Reserve and complete the payment confirmation.
+- Otherwise never tap Select, Reserve or a payment button, and never start a booking.
+- A booking prompt the task did not ask for stops the run, and you ask the person.
 
 ## Interruptions
 - Sign-in prompts: close them with the X. If the task needs the person's account, stop and ask.

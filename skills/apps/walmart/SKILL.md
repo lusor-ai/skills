@@ -30,12 +30,13 @@ bundle_id: com.walmart.electronics
 - Delivery, pickup and shipping options sit under the price. One may read "Out of stock" while another is available. Report the option the task asks about.
 
 ## iPhone gotcha
-On iPhone a tap on a result card may add the item to the cart instead of opening it. Check the cart count after each tap. If an item was added by mistake, open the cart and remove it, then confirm the cart is empty again.
+On iPhone a tap on a result card may add the item to the cart instead of opening it. Check the cart count after each tap. If an item was added by mistake, open the cart and remove that item. Confirm the cart is back to its earlier state, since it may already hold the person's items.
 
-## Do not buy
-- Never tap Add to cart, Buy now, Continue to checkout or Place order unless the task asks you to buy that item.
-- A purchase the task did not ask for stops the run, and you ask the person.
-- Leave offers alone: a OnePay "As low as" offer with Check Offer, a Walmart+ trial or a protection plan checkbox.
+## Do not buy unless explicitly asked
+- When the task asks you to buy an item, buy it: tap Add to cart or Buy now, continue to checkout and complete the payment confirmation with Place order.
+- Otherwise never tap Add to cart, Buy now, Continue to checkout or Place order.
+- A purchase prompt the task did not ask for stops the run, and you ask the person.
+- Unless the task asks, leave offers alone: a OnePay "As low as" offer with Check Offer, a Walmart+ trial or a protection plan checkbox.
 
 ## Interruptions
 - A sign in prompt: close it unless the task needs the person's account. If it does, stop and ask the person.

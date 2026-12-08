@@ -33,8 +33,11 @@ bundle_id: com.target.s2m.TargetApp
 - Fulfillment blocks follow: Pickup, Delivery and Shipping, each with its date. An "Online only" item shows only Shipping. Report only the blocks the page shows.
 - "Sold & shipped by" names the seller when it is not Target.
 
-## Do not buy
-Add to cart, Buy now and checkout buttons start a purchase. Tap them only when the task asks you to buy that item. If an item lands in the cart by mistake, open Cart, remove it and confirm the cart is back to its earlier state.
+## Do not buy unless explicitly asked
+- When the task asks you to buy an item, buy it: tap Add to cart or Buy now, check out and complete the payment confirmation.
+- Otherwise never tap Add to cart, Buy now or checkout, and never start a membership or protection plan.
+- A purchase prompt the task did not ask for stops the run, and you ask the person.
+- If an item lands in the cart by mistake, open Cart and remove that item. Confirm the cart is back to its earlier state.
 
 ## Interruptions
 - A sign-in prompt: close it unless the task needs the person's account. If it does, stop and ask the person.

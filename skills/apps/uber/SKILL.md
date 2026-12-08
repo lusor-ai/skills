@@ -26,9 +26,10 @@ If the task needs Uber and you see this page, stop and ask the person to sign in
 - To check a price, tap "Where to?", enter the pickup and destination, and pick the matching suggestions. The ride list shows each ride type with its price and arrival time.
 - Activity lists past and upcoming trips. Open a trip for its date, route and fare.
 
-## Do not request a ride
-- The confirm button at the bottom of the ride list (for example Choose UberX or Confirm) requests a real ride. Never tap it unless the task asks you to book that ride.
-- A ride the task did not ask for stops the run, and you ask the person.
+## Do not request a ride unless explicitly asked
+- When the task asks you to request a ride, request it: tap the confirm button at the bottom of the ride list (for example Choose UberX or Confirm) and complete any payment confirmation.
+- Otherwise never tap that confirm button. It requests a real ride.
+- A ride prompt the task did not ask for stops the run, and you ask the person.
 - Never add a payment method, a tip or an Uber One subscription unless the task asks.
 
 ## Before reporting

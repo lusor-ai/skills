@@ -27,10 +27,11 @@ bundle_id: com.ebay.iphone
 - The condition on the result card may differ from the listing page (for example "New other" on the card and "Open box" on the page). Report the Condition row on the listing page.
 - An auction shows the current bid, the bid count and the time left instead of a fixed price.
 
-## Do not buy
-- Buy It Now, Add to cart, Place bid and Make offer start a purchase or a binding bid. Never tap them unless the task asks you to buy or bid on that item.
-- A purchase or bid the task did not ask for stops the run, and you ask the person.
-- Leave protection plan add-ons unchecked.
+## Do not buy unless explicitly asked
+- When the task asks you to buy or bid on an item, do it: tap Buy It Now, Add to cart, Place bid or Make offer and complete the payment confirmation.
+- Otherwise never tap those buttons, and never buy, bid or make an offer.
+- A purchase or bid prompt the task did not ask for stops the run, and you ask the person.
+- Leave protection plan add-ons unchecked unless the task asks for one.
 - Add to Watchlist saves the item to the person's account. Don't tap it unless the task asks.
 
 ## Interruptions

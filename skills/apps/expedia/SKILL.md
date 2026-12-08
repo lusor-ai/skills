@@ -30,8 +30,10 @@ bundle_id: com.expedia.bookings
 - A card shows the photo, name, area, guest rating with the review count and the price. Check whether the price is per night or the total, and whether taxes are included, from the card's labels.
 - Tap a card to open the property and its rooms.
 
-## Do not book
-Reserve, Book and payment buttons start a booking. Tap them only when the task asks you to book that stay for those dates. An unrequested booking stops the run, and you ask the person.
+## Do not book unless explicitly asked
+- When the task asks you to book a stay for given dates, book it: tap Reserve or Book and complete the payment confirmation.
+- Otherwise never tap Reserve, Book or a payment button, and never start a booking.
+- A booking prompt the task did not ask for stops the run, and you ask the person.
 
 ## Interruptions
 - A sign-in prompt: close it unless the task needs the person's account. If it does, stop and ask the person.

@@ -28,8 +28,11 @@ bundle_id: com.etsy.etsyforios
 - A price ending in "+" is the lowest price across the listing's options. The price changes when you choose a size, color or personalization.
 - Reviews, shipping and the shop's details sit further down the page. Scroll to reach them.
 
-## Do not buy
-Add to cart, Buy it now and checkout start a purchase. Tap them only when the task asks you to buy that item. Don't message a seller unless the task asks.
+## Do not buy unless explicitly asked
+- When the task asks you to buy an item, buy it: tap Add to cart or Buy it now, check out and complete the payment confirmation.
+- Otherwise never tap Add to cart, Buy it now or checkout.
+- A purchase prompt the task did not ask for stops the run, and you ask the person.
+- Don't message a seller unless the task asks.
 
 ## Interruptions
 - A sign-in prompt: close it unless the task needs the person's account. If it does, stop and ask the person.

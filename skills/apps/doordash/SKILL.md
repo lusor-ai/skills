@@ -28,10 +28,11 @@ Never type a phone number, email, code or password, and never pick a sign-in opt
 - Check the delivery address at the top before reading prices or times. Don't change it unless the task asks, and don't report it.
 - A store card shows the name, rating, delivery time and delivery fee. Open it for the menu, item prices and any fees or minimums.
 
-## Do not order
-- Never tap Add to cart, Checkout or Place order unless the task asks you to order those items.
-- An order the task did not ask for stops the run, and you ask the person.
-- Never start a DashPass trial or subscription.
+## Do not order unless explicitly asked
+- When the task asks you to order items, order them: add them to the cart, check out and complete the payment confirmation with Place order.
+- Otherwise never tap Add to cart, Checkout or Place order.
+- An order prompt the task did not ask for stops the run, and you ask the person.
+- Never start a DashPass trial or subscription unless the task asks.
 
 ## Interruptions
 - A location prompt: tap Don't allow unless the task needs the phone's location. If it does, ask the person first.

@@ -39,8 +39,10 @@ bundle_id: com.airbnb.app
 - Tap a card to open the listing: the title, rating, host, beds and baths, amenities ("Show all amenities"), the cancellation policy and the price with Reserve at the bottom.
 - Tapping the heart on a card saves it to a wishlist. Don't tap it unless the task asks.
 
-## Do not book
-Reserve starts a booking. Tap Reserve, Request to book or a payment button only when the task asks you to book that listing for those dates. A booking the task did not ask for stops the run, and you ask the person.
+## Do not book unless explicitly asked
+- When the task asks you to book a listing for given dates, book it: tap Reserve or Request to book and complete the payment confirmation.
+- Otherwise never tap Reserve, Request to book or a payment button, and never start a booking.
+- A booking prompt the task did not ask for stops the run, and you ask the person.
 
 ## Interruptions
 - Log in or sign up prompts: close them with the X. If the task needs the person's account, stop and ask.

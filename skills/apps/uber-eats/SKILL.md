@@ -24,8 +24,11 @@ bundle_id: com.ubercab.UberEats
 - Check the delivery address shown at the top matches the task before reading prices, fees or delivery times.
 - Report a restaurant's name, rating, delivery fee and time as the screen shows them.
 
-## Do not order
-Add to cart, Checkout and Place order spend the person's money. Tap them only when the task asks you to order those items. An order the task did not ask for stops the run, and you ask the person. Don't change the saved address or payment method.
+## Do not order unless explicitly asked
+- When the task asks you to order items, order them: add them to the cart, check out and complete the payment confirmation with Place order.
+- Otherwise never tap Add to cart, Checkout or Place order.
+- An order prompt the task did not ask for stops the run, and you ask the person.
+- Don't change the saved address or payment method.
 
 ## Interruptions
 - A notification or location prompt: tap Don't allow or Not now unless the task needs the phone's location.

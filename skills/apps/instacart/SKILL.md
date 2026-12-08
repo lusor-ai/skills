@@ -23,8 +23,11 @@ bundle_id: com.instacart.client
 - Read the store, the delivery address and the tab labels from the screen before tapping. Prices differ between stores, so report the store with each price.
 - Check the delivery address matches the task before reading prices, fees or delivery times.
 
-## Do not order
-Add to cart, Checkout and Place order spend the person's money. Tap them only when the task asks you to order those items. An order the task did not ask for stops the run, and you ask the person. Don't change the saved address or payment method.
+## Do not order unless explicitly asked
+- When the task asks you to order items, order them: add them to the cart, check out and complete the payment confirmation with Place order.
+- Otherwise never tap Add to cart, Checkout or Place order.
+- An order prompt the task did not ask for stops the run, and you ask the person.
+- Don't change the saved address or payment method.
 
 ## Interruptions
 - A notification or location prompt: tap Don't allow or Not now unless the task needs the phone's location.
