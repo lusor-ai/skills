@@ -1,0 +1,38 @@
+{
+  "name": "lusor",
+  "displayName": "Lusor",
+  "description": "Skills and MCP configuration for Lusor: run tasks and read app data on your own iPhone or Android, plus skills for popular phone apps.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Lusor",
+    "email": "hello@lusor.ai",
+    "url": "https://lusor.ai"
+  },
+  "homepage": "https://docs.lusor.ai/connect",
+  "repository": "https://github.com/lusor-ai/skills",
+  "license": "MIT",
+  "keywords": [
+    "lusor",
+    "iphone",
+    "android",
+    "mobile-automation",
+    "phone-agent",
+    "app-data",
+    "agent-skills",
+    "mcp"
+  ],
+  "skills": [
+    "./skills/core/lusor",
+    "./skills/core/phone-app-data",
+    "./skills/core/phone-setup",
+    "./skills/core/phone-tasks",
+    "./skills/apps/airbnb",
+    "./skills/apps/amazon-shopping",
+    "./skills/apps/google-account",
+    "./skills/apps/instagram",
+    "./skills/apps/settings",
+    "./skills/apps/tiktok",
+    "./skills/apps/web-browser",
+    "./skills/apps/youtube"
+  ]
+}
