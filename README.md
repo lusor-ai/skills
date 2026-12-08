@@ -30,6 +30,10 @@ npx skills add lusor-ai/skills --skill <name>
 
 Each release replaces this whole repository, so pull requests here are not merged.
 
+## Earn Lusor credits
+
+Lusor pays 2,500 Lusor credits for each merged new app skill verified on a real phone, and 500 credits for each merged substantive flow or reference added to an existing app skill. Lusor grants the credits after maintainer review and merge, not when you open the pull request. [CONTRIBUTING.md](CONTRIBUTING.md) has the terms, the pull request checklist and how to claim.
+
 ## Skills
 
 ### Core
