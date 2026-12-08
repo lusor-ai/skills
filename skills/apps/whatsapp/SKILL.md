@@ -13,7 +13,11 @@ bundle_id: net.whatsapp.WhatsApp
 - Open it with `device_openApp({app: "com.whatsapp"})` on Android or `device_openApp({app: "net.whatsapp.WhatsApp"})` on iPhone.
 
 ## Not set up
-Before WhatsApp is set up on the phone, it opens on "Welcome to WhatsApp" with an animated picture, links to the Privacy Policies, Terms of Service and Learn more, a language button (for example "English") and an "Agree and continue" button. The top bar holds an Accessibility button and a More options menu.
+Before WhatsApp is set up on the phone, it opens on "Welcome to WhatsApp".
+- On iPhone it shows a notice about the Privacy Policies and Terms of Service and a single "Agree and continue" button.
+- On Android it shows an animated picture, links to the Privacy Policies, Terms of Service and Learn more, a language button (for example "English") and an "Agree and continue" button. The top bar holds an Accessibility button and a More options menu.
+
+There is no guest option.
 - "Agree and continue" accepts WhatsApp's terms and leads to phone number registration with an SMS code.
 - Stop and ask the person. Never tap "Agree and continue", type a phone number or enter a verification code yourself.
 
@@ -32,6 +36,9 @@ Before WhatsApp is set up on the phone, it opens on "Welcome to WhatsApp" with a
 ## Interruptions
 - A notification or contacts permission prompt: tap Don't allow unless the task needs it.
 - A backup or "Link a device" prompt: tap "Not now" or Skip, or stop and ask the person.
+
+## Reference guides
+- [references/sign-in-and-guest-gates.md](references/sign-in-and-guest-gates.md): the welcome screen on Android and iPhone and what to do there.
 
 ## Before reporting
 Report each message with the chat name, the sender in groups, and the time as the screen shows them.

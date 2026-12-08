@@ -11,13 +11,21 @@ bundle_id: com.atebits.Tweetie2
 
 ## Opening
 - Open it with `device_openApp({app: "com.twitter.android"})` on Android or `device_openApp({app: "com.atebits.Tweetie2"})` on iPhone.
-- On the first launch X may ask for notification permission. Tap Don't allow.
+- On the first launch on Android, X may ask for notification permission. Tap Don't allow.
+
+## First launch on iPhone
+On iPhone, X first opens on a notifications screen headed "Never miss a moment" with "All notifications", "Only important" and Next. It takes two taps on Next to get past it.
+1. Tap Next. The system notification prompt opens. Tap Don't Allow.
+2. X returns to "Never miss a moment", now showing "All notifications Tap to fix". Ignore the note and tap Next again.
+3. The welcome screen "See what's happening" opens.
 
 ## Signed out, there is no public feed
-When no one is signed in, X opens on a welcome screen with "See what's happening" and sign-in options only:
+When no one is signed in, X opens on a welcome screen with "See what's happening" and sign-in options only. On Android it shows:
 - a Google button and an email button, both icons with no text label,
 - a "Continue with Phone" button,
 - a "Login with username" bar at the bottom, with Terms, Privacy Policy and Cookie Use links.
+
+On iPhone the same screen shows "Continue with Phone" and other account sign-in options, with no guest option.
 
 If the task needs X and you see this screen, stop and ask the person to sign in. Never pick a sign-in option or type a phone number, email, username, code or password yourself.
 
@@ -31,6 +39,9 @@ If the task needs X and you see this screen, stop and ask the person to sign in.
 - Never post, reply, repost, quote, like, bookmark, follow, block or send a message unless the task asks.
 - Never start a Premium subscription. Close its offers with the X or "Not now".
 - A post with a sensitive content warning: stop and ask the person before revealing it.
+
+## Reference guides
+- [references/sign-in-and-guest-gates.md](references/sign-in-and-guest-gates.md): the iPhone notifications onboarding, the signed-out welcome screen on each platform and what to do there.
 
 ## Before reporting
 Report each value with the @handle and the start of the post it came from, and the counts as the screen shows them (for example 12.4K).

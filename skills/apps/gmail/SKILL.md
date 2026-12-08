@@ -13,12 +13,14 @@ bundle_id: com.google.Gmail
 - Open it with `device_openApp({app: "com.google.android.gm"})` on Android or `device_openApp({app: "com.google.Gmail"})` on iPhone.
 
 ## No account added
-On a phone with no email account, Gmail opens a welcome tour.
+On iPhone with no account signed in, Gmail opens on a welcome screen headed "Gmail" with a single "Sign In" button. There is no guest option.
+
+On Android with no email account, Gmail opens a welcome tour.
 1. "New in Gmail": tap "GOT IT".
 2. The setup screen says "You can use this app with all your email addresses." with an "Add an email address" row and a "TAKE ME TO GMAIL" bar at the bottom.
 3. "Add an email address" opens "Set up email" with Google, "Outlook, Hotmail, and Live", Yahoo, "Exchange and Office 365" and Other.
 
-If no account is listed and the task needs the person's email, stop and ask them to add their account. Never pick a provider, type an email address or password, or approve a sign-in yourself.
+If no account is listed and the task needs the person's email, stop and ask them to add their account. Never tap "Sign In", pick a provider, type an email address or password, or approve a sign-in yourself.
 
 ## Reading mail
 - The inbox lists messages newest first: sender, subject, the first line of the body and the time. Unread messages are in bold.
@@ -35,6 +37,9 @@ If no account is listed and the task needs the person's email, stop and ask them
 ## Interruptions
 - A notification prompt: tap Don't allow unless the task needs it.
 - A "Turn on smart features" or "Meet" promotion: tap the dismiss option.
+
+## Reference guides
+- [references/sign-in-and-guest-gates.md](references/sign-in-and-guest-gates.md): the no-account screens on iPhone and Android and what to do there.
 
 ## Before reporting
 Report the sender, subject and date with each value you read, as the screen shows them.

@@ -13,7 +13,7 @@ bundle_id: com.burbn.barcelona
 - Open it with `device_openApp({app: "com.instagram.barcelona"})` on Android or `device_openApp({app: "com.burbn.barcelona"})` on iPhone.
 
 ## Signed out, there is no way in
-When no one is signed in, Threads opens on a login screen with no guest or "Use without a profile" option. It has two controls:
+When no one is signed in, Threads opens on a login screen on both Android and iPhone, with no guest or "Use without a profile" option. It has two controls:
 - a large "Log in with Instagram" button with the Instagram icon and a chevron,
 - a grey "Create Instagram account" text button at the bottom.
 
@@ -32,6 +32,9 @@ If the task needs Threads and you see this screen, stop and ask the person to si
 ## Interruptions
 - A notification prompt: tap Don't allow.
 - A prompt to link or switch Instagram accounts: stop and ask the person.
+
+## Reference guides
+- [references/sign-in-and-guest-gates.md](references/sign-in-and-guest-gates.md): the signed-out login screen on Android and iPhone and what to do there.
 
 ## Before reporting
 Report each value with the username and the start of the thread it came from, and the counts as the screen shows them.

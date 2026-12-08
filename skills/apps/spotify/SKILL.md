@@ -13,7 +13,7 @@ bundle_id: com.spotify.client
 - Open it with `device_openApp({app: "com.spotify.music"})` on Android or `device_openApp({app: "com.spotify.client"})` on iPhone.
 
 ## Signed out, there is no way in
-When no one is signed in, Spotify opens on a start screen with the Spotify logo, "Millions of songs. Free on Spotify." and only two buttons: a green "Sign up free" button and an outlined "Log in" button. There is no browse or guest option.
+When no one is signed in, Spotify opens on a start screen on both Android and iPhone, with the Spotify logo, "Millions of songs. Free on Spotify." and only two buttons: a green "Sign up free" button and an outlined "Log in" button. There is no browse or guest option.
 - If the task needs Spotify and you see this screen, stop and ask the person to sign in.
 - Never tap "Sign up free", create an account, or type an email or password yourself.
 
@@ -32,6 +32,9 @@ When no one is signed in, Spotify opens on a start screen with the Spotify logo,
 ## Interruptions
 - A notification prompt: tap Don't allow.
 - An ad between songs on the free plan: wait for it to end. Never tap the ad's link.
+
+## Reference guides
+- [references/sign-in-and-guest-gates.md](references/sign-in-and-guest-gates.md): the signed-out start screen on Android and iPhone and what to do there.
 
 ## Before reporting
 Report the exact title and artist as the screen shows them, and say whether playback is playing or paused.
