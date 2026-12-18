@@ -15,9 +15,11 @@ explains the `SKILL.md` format, the scope rules and the `verification.json`
 record. Lusor reviews each skill, verifies it on a real phone and moves it to
 `skills/`. The next catalog release copies it here.
 
-MCP and workflow skills go to
-[lusor-ai/plugins](https://github.com/lusor-ai/plugins), under
-`plugins/lusor/skills/`. The credit bounty below covers app skills only.
+Core MCP and workflow skills go to
+[lusor-ai/lusor](https://github.com/lusor-ai/lusor/tree/main/plugins/lusor/skills),
+under `plugins/lusor/skills/`. Kits go to
+[lusor-ai/lusor](https://github.com/lusor-ai/lusor/tree/main/kits), under
+`kits/`. The credit bounty below covers app skills only.
 
 ## Credit bounty
 

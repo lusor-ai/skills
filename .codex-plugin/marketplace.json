@@ -8,7 +8,7 @@
     {
       "name": "lusor",
       "source": "./",
-      "description": "Skills and MCP configuration for Lusor: run tasks and read app data on your own iPhone or Android, plus skills for popular phone apps."
+      "description": "Skills and MCP configuration for Lusor to run tasks and read app data on your own iPhone or Android, plus phone app skills and runnable Kits."
     }
   ]
 }

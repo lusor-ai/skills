@@ -1,8 +1,8 @@
 {
   "name": "lusor",
   "displayName": "Lusor",
-  "description": "Skills and MCP configuration for Lusor: run tasks and read app data on your own iPhone or Android, plus skills for popular phone apps.",
-  "version": "0.1.0",
+  "description": "Skills and MCP configuration for Lusor to run tasks and read app data on your own iPhone or Android, plus phone app skills and runnable Kits.",
+  "version": "0.2.0",
   "author": {
     "name": "Lusor",
     "email": "hello@lusor.ai",
@@ -55,6 +55,11 @@
     "./skills/apps/web-browser",
     "./skills/apps/whatsapp",
     "./skills/apps/x",
-    "./skills/apps/youtube"
+    "./skills/apps/youtube",
+    "./skills/kits/airbnb-stay-finder",
+    "./skills/kits/amazon-price-compare",
+    "./skills/kits/authenticated-purchase",
+    "./skills/kits/mobile-qa-checkout",
+    "./skills/kits/tiktok-video-research"
   ]
 }

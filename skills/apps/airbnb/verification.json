@@ -8,6 +8,15 @@
       "device": "Samsung SM-A166P",
       "os_version": "Android 15",
       "app_version": "26.48"
+    },
+    {
+      "date": "2026-12-10",
+      "result": "pass",
+      "task": "Search Airbnb on iPhone for stays in Alfama, apply a nightly price filter, and report 5 listings with their titles, prices and ratings without booking",
+      "platform": "ios",
+      "device": "iPhone 16",
+      "os_version": "iOS 27.0.1",
+      "app_version": "26.48"
     }
   ]
 }

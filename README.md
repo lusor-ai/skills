@@ -1,8 +1,8 @@
 # Lusor skills
 
-Lusor is mobile infrastructure for AI agents. This is the catalog of its skills, in the [Agent Skills](https://agentskills.io) format. Core skills teach an agent to use Lusor's MCP server on your own iPhone or Android. App skills teach it to use one phone app. Claude Code, Cursor and OpenAI Codex can also install the catalog as a plugin.
+Lusor is mobile infrastructure for AI agents. This is the catalog of its skills in the [Agent Skills](https://agentskills.io) format. Core skills teach an agent to use Lusor's MCP server on your own iPhone or Android. App skills teach it to use one phone app. Kits pair a skill with a runnable `@lusor/sdk` TypeScript job, a JSON Schema, and verified real-phone output. Claude Code, Cursor, and OpenAI Codex can install the catalog as a plugin.
 
-This repository is a distribution catalog. Each release copies every folder under `skills/` from its source repository. Install skills from here, and open pull requests in the source repository.
+This repository is a distribution catalog. Each release copies every folder under `skills/` from [`lusor-ai/lusor`](https://github.com/lusor-ai/lusor). Install skills from here, and open pull requests in `lusor-ai/lusor`.
 
 ## Install
 
@@ -13,20 +13,22 @@ npx skills add lusor-ai/skills
 This opens a picker over the whole catalog. To install one skill by name:
 
 ```bash
-npx skills add lusor-ai/skills --skill <name>
+npx skills add lusor-ai/skills --skill "<name>"
 ```
 
 ## Catalog layout
 
 | Path | What it holds | Source |
 |---|---|---|
-| [`skills/core/`](./skills/core) | MCP and workflow skills: running phone tasks, reading app data, connecting a phone | [`lusor-ai/plugins`](https://github.com/lusor-ai/plugins) |
-| [`skills/apps/`](./skills/apps) | Phone app skills: where things are in an app, which steps work, and the traps to avoid | [`lusor-ai/lusor`](https://github.com/lusor-ai/lusor/tree/main/skills) |
+| [`skills/core/`](./skills/core) | MCP and workflow skills for running phone tasks, reading app data, and connecting a phone | [`lusor-ai/lusor`](https://github.com/lusor-ai/lusor/tree/main/plugins/lusor/skills) |
+| [`skills/apps/`](./skills/apps) | Phone app skills covering where controls live, which steps work, and which traps to avoid | [`lusor-ai/lusor`](https://github.com/lusor-ai/lusor/tree/main/skills) |
+| [`skills/kits/`](./skills/kits) | Runnable outcome-first jobs pairing a `SKILL.md` with a typed `@lusor/sdk` runner, JSON Schema, and verified output | [`lusor-ai/lusor`](https://github.com/lusor-ai/lusor/tree/main/kits) |
 
 ## Where to open a pull request
 
-- **Phone app skills** go to [`lusor-ai/lusor`](https://github.com/lusor-ai/lusor). New app skills start in `skills-unverified/`. The README in `skills/` there explains the format, the scope rules and how a skill is verified on a real phone.
-- **MCP and workflow skills** go to [`lusor-ai/plugins`](https://github.com/lusor-ai/plugins), under `plugins/lusor/skills/`.
+- **Phone app skills** go to [`lusor-ai/lusor`](https://github.com/lusor-ai/lusor). New app skills start in `skills-unverified/`. The README in `skills/` explains the format, the scope rules, and how Lusor verifies a skill on a real phone.
+- **Core MCP and workflow skills** go to [`lusor-ai/lusor`](https://github.com/lusor-ai/lusor/tree/main/plugins/lusor/skills), under `plugins/lusor/skills/`.
+- **Kits** go to [`lusor-ai/lusor`](https://github.com/lusor-ai/lusor/tree/main/kits), under `kits/`.
 
 Each release replaces this whole repository, so pull requests here are not merged.
 
@@ -40,9 +42,9 @@ Lusor pays 2,500 Lusor credits for each merged new app skill verified on a real 
 
 | Skill | Description |
 |---|---|
-| [`lusor`](./skills/core/lusor) | Use when the user asks to control their iPhone or Android phone, run a task in a mobile app, read or extract data from a phone app, inspect a phone screen, or connect a phone to Lusor. Picks the right lusor_* MCP tool across app data (lusor_map, lusor_scrape, lusor_crawl, lusor_interact), phone agent tasks (lusor_agent), direct screen control (lusor_screenshot, lusor_screen_state, lusor_phone_action), and phone setup (lusor_connect_phone). |
-| [`phone-app-data`](./skills/core/phone-app-data) | Use when extracting text, structured JSON, screenshots, or multi-page listings from real iPhone or Android apps with Lusor's app-data MCP tools (lusor_map, lusor_scrape, lusor_crawl, lusor_check_crawl_status, lusor_interact, lusor_interact_stop). |
-| [`phone-setup`](./skills/core/phone-setup) | Use when the user has no phone connected to Lusor yet, wants to pair their own iPhone or Android phone, or hits an offline or disconnected phone while using Lusor MCP tools. |
+| [`lusor`](./skills/core/lusor) | Use when the user asks to control their iPhone or Android phone, run a task in a mobile app, read or search data from a phone app, inspect a phone screen, check a phone's connection status, or connect a phone to Lusor. Picks the right lusor_* MCP tool across app data (lusor_map, lusor_scrape, lusor_search, lusor_crawl, lusor_interact), phone agent tasks (lusor_agent), direct screen control (lusor_screenshot, lusor_screen_state, lusor_phone_action), and phone setup or diagnostics (lusor_check_connection, lusor_connect_phone). |
+| [`phone-app-data`](./skills/core/phone-app-data) | Use when extracting text, structured JSON, screenshots, videos, or multi-page listings from real iPhone or Android apps with Lusor's app-data MCP tools (lusor_map, lusor_scrape, lusor_search, lusor_crawl, lusor_check_crawl_status, lusor_interact, lusor_interact_stop). |
+| [`phone-setup`](./skills/core/phone-setup) | Use when the user has no phone connected to Lusor yet, wants to pair their own iPhone or Android phone, or hits an offline, paused, busy, or disconnected phone while using Lusor MCP tools. |
 | [`phone-tasks`](./skills/core/phone-tasks) | Use when handing a multi-step job on the user's iPhone or Android phone to Lusor's autonomous phone agent (lusor_agent, lusor_agent_status, lusor_agent_reply, lusor_stop), installing free apps from the App Store or Play Store, or combining agent runs with direct screen checks. |
 
 ### Apps
@@ -51,7 +53,7 @@ An app skill is verified when a Lusor run on a real phone completed its tasks. T
 
 | Skill | Platform | Verified on a real phone | Description |
 |---|---|---|---|
-| [`airbnb`](./skills/apps/airbnb) | Android, iPhone | Verified 2026-12-08 | Search and compare stays in the Airbnb app on Android and iPhone. Use when the task involves finding a place to stay by destination, dates and guests, filtering by price or amenities, reading a listing's price, rating or details, or switching between the map and the list. |
+| [`airbnb`](./skills/apps/airbnb) | Android, iPhone | Verified 2026-12-10 | Search and compare stays in the Airbnb app on Android and iPhone. Use when the task involves finding a place to stay by destination, dates and guests, filtering by price or amenities, reading a listing's price, rating or details, or switching between the map and the list. |
 | [`amazon-shopping`](./skills/apps/amazon-shopping) | Android, iPhone | Verified 2026-12-08 | Navigate and automate the Amazon Shopping app on Android and iPhone. Use when the task involves searching Amazon, filtering results by price, browsing products, adding to cart, or checking out. |
 | [`best-buy`](./skills/apps/best-buy) | Android, iPhone | Verified 2026-12-08 | Search and compare products in the Best Buy app on Android and iPhone. Use when the task involves finding an item on Best Buy, filtering or sorting results, or reading a product's title, model, SKU, price, rating, pickup or shipping options. |
 | [`booking-com`](./skills/apps/booking-com) | Android, iPhone | Verified 2026-12-08 | Search and compare stays in the Booking.com app on Android and iPhone. Use when the task involves finding a hotel or apartment by destination, dates and guests, sorting or filtering results by price, rating or budget, or reading a property's score, reviews, price and taxes. |
@@ -73,7 +75,7 @@ An app skill is verified when a Lusor run on a real phone completed its tasks. T
 | [`spotify`](./skills/apps/spotify) | Android, iPhone | Verified 2026-12-08 | Open the Spotify music app on Android and iPhone to find and play music and podcasts. Use when the task involves searching for a song, artist, album, playlist or podcast, playing or pausing it, or reading the library, and to handle the start screen Spotify shows when no one is signed in. |
 | [`target`](./skills/apps/target) | Android, iPhone | Verified 2026-12-08 | Search and compare products in the Target app on Android and iPhone. Use when the task involves finding an item on Target, filtering or sorting results, or reading a product's title, price, sale price, rating, colors or pickup, delivery and shipping options. |
 | [`threads`](./skills/apps/threads) | Android, iPhone | Verified 2026-12-08 | Open and read the Threads app by Instagram on Android and iPhone. Use when the task involves reading threads, replies, likes or reposts, a profile, or searching Threads, and to handle the login screen Threads shows when no one is signed in. |
-| [`tiktok`](./skills/apps/tiktok) | Android, iPhone | Verified 2026-12-08 | Browse and read the TikTok app on Android and iPhone. Use when the task involves the For You or Following feed, watching or reading videos, likes, comments, saves, shares, a creator's profile, a sound, or searching TikTok. |
+| [`tiktok`](./skills/apps/tiktok) | Android, iPhone | Verified 2026-12-10 | Browse and read the TikTok app on Android and iPhone. Use when the task involves the For You or Following feed, watching or reading videos, likes, comments, saves, shares, a creator's profile, a sound, or searching TikTok. |
 | [`uber`](./skills/apps/uber) | Android, iPhone | Verified 2026-12-08 | Open the Uber ride app on Android and iPhone and check ride options, prices and trips. Use when the task involves looking up a ride price or arrival time, comparing ride types, or reading past trips, and to handle the sign-in screen Uber shows when no one is signed in. |
 | [`uber-eats`](./skills/apps/uber-eats) | Android, iPhone | Verified 2026-12-08 | Open the Uber Eats app on Android and iPhone and handle its sign-in wall. Use when the task involves Uber Eats restaurants, menus, groceries or food delivery, so the agent knows the app needs the person's account before it shows anything. |
 | [`walmart`](./skills/apps/walmart) | Android, iPhone | Verified 2026-12-08 | Search and compare products in the Walmart app on Android and iPhone. Use when the task involves finding a product, filtering or sorting results, or reading a product's price, rating, review count or delivery options. |
@@ -82,9 +84,21 @@ An app skill is verified when a Lusor run on a real phone completed its tasks. T
 | [`x`](./skills/apps/x) | Android, iPhone | Verified 2026-12-08 | Open and read the X (formerly Twitter) app on Android and iPhone. Use when the task involves reading posts, a profile, replies, likes or reposts, searching X, or checking trends, and to handle the sign-in screen X shows when no one is signed in. |
 | [`youtube`](./skills/apps/youtube) | Android, iPhone | Verified 2026-12-08 | Search, watch and read video and Shorts details in the YouTube app on Android and iPhone. Use when the task involves finding a video or channel, reading a video's title, views, likes or comments, browsing Shorts, or checking subscriptions. |
 
+### Kits
+
+Each Kit pairs a `SKILL.md` with a runnable TypeScript `@lusor/sdk` runner (`run.ts`), a JSON Schema (`output.schema.json`), and verified real-phone output (`sample-output.json`).
+
+| Skill | Platform | Capabilities | Description |
+|---|---|---|---|
+| [`airbnb-stay-finder`](./skills/kits/airbnb-stay-finder) | Android, iPhone | `read` | Search Airbnb by destination, dates, guests, and nightly price cap, distinguishing displayed multi-night totals from per-night prices and returning ranked stays as JSON. |
+| [`amazon-price-compare`](./skills/kits/amazon-price-compare) | Android, iPhone | `read` | Compare the Buy Box price, list price, rating, and New or Used seller offers for a product in the Amazon shopping app, with optional country geo-routing. |
+| [`authenticated-purchase`](./skills/kits/authenticated-purchase) | Android, iPhone | `read`, `act`, `transact` | Complete an authenticated purchase in a shopping app using workspace Vault secrets that never reach the model, pausing at a mandatory human approval gate before placing the order. |
+| [`mobile-qa-checkout`](./skills/kits/mobile-qa-checkout) | Android, iPhone | `read`, `act` | Run an end-to-end checkout QA check in Swag Labs using deterministic page.snapshot() and generational ref taps with StaleRefError recovery, falling back to the AI agent on unexpected screens. |
+| [`tiktok-video-research`](./skills/kits/tiktok-video-research) | Android, iPhone | `read` | Research TikTok videos on a topic and extract creator display name, caption, engagement counts, sponsored status, and structured takeaways as JSON. |
+
 ## Plugins
 
-The repository root is a plugin for three coding agents. Each plugin installs every skill in `skills/core/` and `skills/apps/` and connects Lusor's MCP server.
+The repository root is a plugin for three coding agents. Each plugin installs every skill in `skills/core/`, `skills/apps/`, and `skills/kits/` and connects Lusor's MCP server.
 
 | Agent | Manifest |
 |---|---|
