@@ -49,7 +49,7 @@ Lusor pays 2,500 Lusor credits for each merged new app skill verified on a real 
 
 ### Apps
 
-An app skill is verified when a Lusor run on a real phone completed its tasks. The run record is in `verification.json` beside the skill.
+An app skill is verified when a Lusor run on a real phone completed its tasks. The run record is in `verification.json` beside the skill. Browse verified app skills at [browseapps.sh](https://browseapps.sh/).
 
 | Skill | Platform | Verified on a real phone | Description |
 |---|---|---|---|
