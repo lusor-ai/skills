@@ -23,20 +23,27 @@ under `plugins/lusor/skills/`. Kits go to
 
 ## Credit bounty
 
-Lusor pays Lusor credits for app skill pull requests it merges:
+Lusor grants Lusor credits only after verifying an app skill on a real phone
+and promoting it into the main verified `skills/` catalog, or merging a
+substantive verified update into `skills/`:
 
-| Pull request | Credits |
+| Outcome | Credits |
 |---|---|
-| A new app skill verified on a real phone: `SKILL.md` and `verification.json`, with a clean review and passing CI checks | 2,500 |
-| A substantive flow or reference: a new `references/*.md` file, or substantial verified flow depth added to an existing app skill | 500 |
+| A new app skill verified by Lusor on a real phone and promoted into `skills/`: `SKILL.md` and `verification.json`, with a clean review and passing CI checks | 2,500 |
+| A merged substantive verified flow or reference in `skills/`: a new `references/*.md` file, or substantial verified flow depth added to an existing app skill | 500 |
+| Opening a pull request or merging a draft into `skills-unverified/` | 0 |
 
-Lusor grants credits only after maintainer review and merge. Opening a pull
-request earns nothing. In lusor-ai/lusor a pull request counts as merged when
-Lusor applies it, as that repository's `CONTRIBUTING.md` describes.
+Lusor grants credits only after Lusor verifies the skill on a real phone and
+promotes it into the main verified `skills/` catalog, or merges a substantive
+verified update into `skills/`. Opening a pull request or merging into
+`skills-unverified/` earns 0 credits. In lusor-ai/lusor a pull request counts
+as merged when Lusor applies it, as that repository's `CONTRIBUTING.md`
+describes.
 
-Typo fixes, formatting-only edits, link fixes and duplicate new skill
-submissions for apps already in `skills/` do not qualify. Substantive updates
-and `references/*.md` files for existing skills qualify for the 500-credit tier.
+Typo fixes, formatting-only edits, link fixes, `skills-unverified/` drafts,
+and duplicate new skill submissions for apps already in `skills/` do not
+qualify. Substantive verified updates and `references/*.md` files merged into
+existing skills in `skills/` qualify for the 500-credit tier.
 
 Every pull request follows these rules:
 
@@ -67,4 +74,6 @@ Copy this checklist into your pull request description and tick each line:
 Put your Lusor workspace ID in the pull request description. To keep your
 account details off GitHub, email support@lusor.ai instead, with a link to the
 merged pull request and your Lusor account email. Lusor credits the workspace
-after maintainer review and merge.
+only after Lusor verifies the skill on a real phone and promotes it into the
+main verified `skills/` catalog, or merges a substantive verified update into
+`skills/`.
